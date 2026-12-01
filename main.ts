@@ -18,6 +18,16 @@ function validate(line: string): void {
   if (line.includes("\n") || line.includes("\r")) {
     throw new Error("entry must be a single line");
   }
+  // Tightened guard (rev 2): no leading/trailing whitespace and no control
+  // characters — either would waste gate characters or risk a rejected file.
+  if (line !== line.trim()) {
+    throw new Error("entry must not start or end with white space");
+  }
+  for (const ch of line) {
+    if (ch.codePointAt(0)! < 0x20 || ch.codePointAt(0) === 0x7f) {
+      throw new Error(`entry must not contain control character U+${ch.codePointAt(0)!.toString(16).padStart(4, "0")}`);
+    }
+  }
 }
 
 validate(LINE);
