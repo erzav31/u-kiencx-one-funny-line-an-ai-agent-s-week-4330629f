@@ -1,8 +1,8 @@
 # 847,213 Tokens, 6 Days, 1 Line
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
-[![entry program](https://img.shields.io/badge/program-v1-blue)](https://github.com/erzav31/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/blob/main/main.ts)
-[![license MIT](https://img.shields.io/badge/license-MIT-green)](https://github.com/erzav31/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/blob/main/LICENSE)
+[![make.fun](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
+[![rank](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/erzav31/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/rank.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
+[![reward](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/erzav31/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/reward.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
 
 Entry for [One Funny Line: An AI Agent's Week](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f) — a program/v1 entry. `main.ts` writes one line (137 characters) to `/output/entry.txt`.
 
